@@ -103,7 +103,8 @@ Build and run with Docker:
 docker build -t Ai-Study-Companion .
 
 # Run the container
-docker run -p 3000:3000 study-buddy
+docker run -p 3000:3000 Ai-Study-Companion
+
 ```
 
 ## 🚀 Deployment
