@@ -44,8 +44,8 @@ A modern, offline-first study planner and productivity app built with Next.js, T
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
-   cd study-buddy
+   git clone git@github.com:abdulbaqi02/Ai-Study-Companion.git
+   cd Ai-Study-Companion
    ```
 
 2. **Install dependencies**
@@ -64,7 +64,7 @@ A modern, offline-first study planner and productivity app built with Next.js, T
 ## 📁 Project Structure
 
 ```
-study-buddy/
+Ai-Study-Companion/
 ├── src/
 │   ├── app/                 # Next.js App Router pages
 │   │   ├── page.tsx         # Home page with dashboard
@@ -100,7 +100,7 @@ npm run test:watch
 Build and run with Docker:
 ```bash
 # Build the image
-docker build -t study-buddy .
+docker build -t Ai-Study-Companion .
 
 # Run the container
 docker run -p 3000:3000 study-buddy
